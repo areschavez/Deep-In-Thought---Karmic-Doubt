@@ -1,0 +1,1 @@
+HurtPlayer(point_direction(x,y,obj_belle.x,obj_belle.y),16,1);

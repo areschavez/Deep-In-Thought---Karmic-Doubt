@@ -1,0 +1,1 @@
+HurtPlayer(point_direction(x,y,obj_belle.x,obj_belle.y),enemy_contact_force,enemy_contact_damage);

@@ -1,0 +1,1 @@
+is_story_over = false;

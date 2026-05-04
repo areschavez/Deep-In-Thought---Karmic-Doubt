@@ -1,0 +1,1 @@
+global.flags[FLAGS.TEMPLE_MAZE_B_UNLOCKED] = true;
